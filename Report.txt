@@ -1,0 +1,90 @@
+# **DIGITAL LITERACY PROJECT REPORT**
+
+---
+
+## **Title Page**
+
+**Course Code:** CSE0001
+**Course Title:** Digital Literacy
+
+**Submitted By:**
+Name: Amresh Verma
+Registration Number: 25BAI10842
+Branch: Artificial Intelligence and Machine Learning
+Year: 2026
+
+**Institution:**
+VIT Bhopal University
+
+
+---
+
+## **Introduction (100–150 words)**
+
+In today’s technology-driven world, digital literacy has become an essential skill for students. It involves the ability to effectively use digital tools, access and evaluate information, and communicate responsibly in an online environment. Digital literacy is not limited to basic computer usage but also includes understanding online safety, professional communication, and ethical digital behavior.
+
+This project was assigned to help students develop practical knowledge of various digital platforms and tools. Through different tasks, such as creating an infographic, building a digital portfolio, exploring coding platforms, learning email etiquette, and understanding cybercrime, the project provided hands-on experience. It helped in improving both technical and communication skills. Overall, this project plays an important role in preparing students to become responsible and efficient digital citizens in their academic and professional lives.
+
+---
+
+## **Task 1 Write-up (150–200 words)**
+
+For this task, I created a Digital Literacy Awareness Infographic using Canva. The purpose of this infographic was to present important information about digital literacy in a simple and visually appealing manner. I included key topics such as the meaning of digital literacy, useful digital tools for students, safe internet practices, email etiquette, and maintaining a professional online presence.
+
+The design was structured in sections so that each topic could be easily understood. I used simple text, proper headings, and visual elements to make the infographic attractive and informative. The tool Canva made it easier to design even without advanced graphic skills.
+
+One challenge I faced was organizing the content in a limited space without making the design look crowded. However, this helped me learn how to present information clearly and effectively. Overall, this task improved my creativity and helped me understand how to communicate important concepts visually.
+
+---
+
+## **Task 2 Write-up (150–200 words)**
+
+In this task, I created and updated my profiles on different digital platforms such as GitHub and LinkedIn. These platforms are important for building a professional online presence. On GitHub, I created a profile README where I added my basic details such as name, branch, and learning goals. This platform is mainly used to store and manage coding projects.
+
+On LinkedIn, I completed my education details, which helps in building a professional identity and connecting with others in the academic and professional community. These platforms are useful for showcasing skills, achievements, and projects.
+
+I chose these platforms because they are widely used by students and professionals. In the future, I plan to regularly update my GitHub with new projects and use LinkedIn for networking and exploring internship opportunities. This task helped me understand the importance of maintaining a professional digital presence from the beginning of my academic journey.
+
+---
+
+## **Task 3 Write-up (150–200 words)**
+
+During this task, I worked with different digital tools including Google Docs, Canva, ChatGPT, HackerRank, and Google Forms. Google Docs was used for writing and organizing the content, while Canva helped in designing visual elements. ChatGPT supported me by providing ideas and explanations.
+
+I used HackerRank to solve beginner-level coding problems, which helped me improve my programming skills and logical thinking. Additionally, I created a Digital Literacy Awareness Quiz using Google Forms. This allowed me to design questions and collect responses in an organized way.
+
+These platforms are useful because they make learning interactive and practical. Coding platforms like HackerRank help in skill development, while Google Forms is useful for surveys and quizzes. This task helped me gain experience with important academic tools and understand how they can be used effectively in studies and collaboration.
+
+---
+
+## **Task 4 Write-up (100–150 words)**
+
+Poor digital communication can lead to misunderstandings and negative impressions. For example, if a student sends an email to a professor without a proper subject line, greeting, or polite tone, it may appear unprofessional and disrespectful. This can result in the message being ignored or misunderstood.
+
+Such situations can be avoided by following proper email etiquette. A clear subject line, respectful greeting, and well-structured content are essential for effective communication. This task helped me understand the importance of professional communication and how small mistakes can create problems. I learned that maintaining clarity, politeness, and proper structure in emails is very important in both academic and professional environments.
+
+---
+
+## **Task 5 Write-up (100–150 words)**
+
+While researching cybercrime, I was surprised to learn how easily people can become victims of online fraud, especially UPI scams. Many users are not aware that entering a UPI PIN is only required for sending money, not receiving it. This lack of awareness is often exploited by fraudsters.
+
+This task made me more cautious about online activities and digital transactions. One important habit I will change is being more careful before clicking on unknown links or responding to suspicious messages. I will also verify payment requests before approving them. Overall, this task helped me understand the importance of staying alert and informed while using digital platforms.
+
+---
+
+## **Conclusion (100 words)**
+
+This Digital Literacy Project has helped me gain valuable knowledge about various digital tools, platforms, and online practices. I learned how to create visual content, build a professional online presence, practice coding, communicate effectively, and stay safe from cyber threats. The project improved my technical skills, creativity, and awareness of responsible digital behavior. It also highlighted the importance of digital literacy in both academic and professional life. Overall, this project has prepared me to use technology more effectively and responsibly in the future.
+
+---
+
+## **References**
+
+* https://www.canva.com
+* https://www.github.com
+* https://www.hackerrank.com
+* https://forms.google.com
+* https://cybercrime.gov.in
+
+---

@@ -1,0 +1,5 @@
+UPI fraud is one of the most common types of cybercrime in India, where attackers trick users into transferring money through digital payment apps. This type of fraud usually begins when the victim receives a call, message, or link from someone pretending to be a bank official, customer support agent, or even a known contact. The fraudster may ask the victim to scan a QR code, click on a link, or approve a payment request.
+
+In a typical scenario, the attacker convinces the victim that they will receive money, but instead, they are actually authorizing a payment. Once the victim enters their UPI PIN, the money is instantly transferred to the fraudster’s account. These scams often target students and individuals who are not fully aware of digital payment security.
+
+The consequences of such fraud include financial loss, stress, and difficulty in recovering the stolen money. In many cases, victims realize the mistake only after the transaction is completed. This highlights the importance of awareness and careful handling of digital payment systems.
